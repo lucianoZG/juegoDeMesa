@@ -1,0 +1,9 @@
+# Normalizar todos los archivos de texto a LF en el repo
+* text=auto eol=lf
+
+# Archivos de código Java y formularios NetBeans
+*.java text eol=lf
+*.form text eol=lf
+*.xml text eol=lf
+*.properties text eol=lf
+*.md text eol=lf

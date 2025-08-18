@@ -1,0 +1,33 @@
+# ================================
+# Archivos de NetBeans que NO van
+# ================================
+
+# Directorios de compilación
+/build/
+/dist/
+
+# Archivos compilados de Java
+*.class
+
+# Archivos empaquetados (JAR/WAR/EAR)
+*.jar
+*.war
+*.ear
+
+# Configuración privada del usuario en NetBeans
+/nbproject/private/
+
+# Archivos de cache
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store        # macOS
+Thumbs.db        # Windows
+desktop.ini      # Windows
