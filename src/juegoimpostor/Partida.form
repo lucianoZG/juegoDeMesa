@@ -30,6 +30,12 @@
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="14" style="0"/>
         </Property>
+<<<<<<< HEAD
+=======
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+>>>>>>> 6c861fe (Primeras modificaciones)
         <Property name="text" type="java.lang.String" value="Pulsa el boton &quot;determinar&quot; para conocer tu personaje o rol. Luego, has clic en &quot;Limpiar&quot;"/>
       </Properties>
       <Constraints>
@@ -96,6 +102,14 @@
       </Constraints>
     </Component>
     <Component class="javax.swing.JLabel" name="wallpaper">
+<<<<<<< HEAD
+=======
+      <Properties>
+        <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+          <Image iconType="3" name="/imagenes/14749bb109fb4d289fd6969319dbce5b.jpg"/>
+        </Property>
+      </Properties>
+>>>>>>> 6c861fe (Primeras modificaciones)
       <Constraints>
         <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
           <AbsoluteConstraints x="0" y="0" width="620" height="300"/>

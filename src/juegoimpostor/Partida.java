@@ -21,6 +21,11 @@ public class Partida extends javax.swing.JFrame {
     private int personajeElegido;
 
     private int numJugadores;
+<<<<<<< HEAD
+=======
+    
+//    private int numImpostores;
+>>>>>>> 6c861fe (Primeras modificaciones)
 
     /**
      * Creates new form Partida
@@ -67,6 +72,10 @@ public class Partida extends javax.swing.JFrame {
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel_CantJugadores.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+<<<<<<< HEAD
+=======
+        jLabel_CantJugadores.setForeground(new java.awt.Color(255, 255, 255));
+>>>>>>> 6c861fe (Primeras modificaciones)
         jLabel_CantJugadores.setText("Pulsa el boton \"determinar\" para conocer tu personaje o rol. Luego, has clic en \"Limpiar\"");
         getContentPane().add(jLabel_CantJugadores, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 30, 560, -1));
 
@@ -95,6 +104,11 @@ public class Partida extends javax.swing.JFrame {
         jTextField_Personaje.setEditable(false);
         jTextField_Personaje.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         getContentPane().add(jTextField_Personaje, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 90, 370, 40));
+<<<<<<< HEAD
+=======
+
+        wallpaper.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/14749bb109fb4d289fd6969319dbce5b.jpg"))); // NOI18N
+>>>>>>> 6c861fe (Primeras modificaciones)
         getContentPane().add(wallpaper, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 620, 300));
 
         pack();

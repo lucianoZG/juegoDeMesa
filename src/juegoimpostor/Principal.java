@@ -34,18 +34,26 @@ public class Principal extends javax.swing.JFrame {
     private void initComponents() {
 
         jLabel_Titulo1 = new javax.swing.JLabel();
+<<<<<<< HEAD
         jLabel_Titulo2 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
         jButton2 = new javax.swing.JButton();
         jLabel_CantJugadores = new javax.swing.JLabel();
         jComboBox_NumJugadores = new javax.swing.JComboBox<>();
         jLabel1 = new javax.swing.JLabel();
+=======
+        jButton1 = new javax.swing.JButton();
+        jButton2 = new javax.swing.JButton();
+        jLabel1 = new javax.swing.JLabel();
+        btnOpciones = new javax.swing.JButton();
+>>>>>>> 6c861fe (Primeras modificaciones)
         wallpaper = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel_Titulo1.setFont(new java.awt.Font("Comic Sans MS", 1, 36)); // NOI18N
+<<<<<<< HEAD
         jLabel_Titulo1.setText("Juego del");
         getContentPane().add(jLabel_Titulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 180, 70));
 
@@ -54,6 +62,12 @@ public class Principal extends javax.swing.JFrame {
         jLabel_Titulo2.setText("Impostor");
         getContentPane().add(jLabel_Titulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 20, 180, 70));
 
+=======
+        jLabel_Titulo1.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel_Titulo1.setText("Juego del");
+        getContentPane().add(jLabel_Titulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 180, 70));
+
+>>>>>>> 6c861fe (Primeras modificaciones)
         jButton1.setBackground(new java.awt.Color(153, 153, 255));
         jButton1.setFont(new java.awt.Font("Arial", 1, 24)); // NOI18N
         jButton1.setForeground(new java.awt.Color(255, 255, 255));
@@ -63,12 +77,17 @@ public class Principal extends javax.swing.JFrame {
                 jButton1ActionPerformed(evt);
             }
         });
+<<<<<<< HEAD
         getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(320, 250, 210, 50));
+=======
+        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 250, 210, 50));
+>>>>>>> 6c861fe (Primeras modificaciones)
 
         jButton2.setBackground(new java.awt.Color(153, 153, 255));
         jButton2.setFont(new java.awt.Font("Arial", 1, 24)); // NOI18N
         jButton2.setForeground(new java.awt.Color(255, 255, 255));
         jButton2.setText("Agregar Personajes");
+<<<<<<< HEAD
         getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 250, 280, 50));
 
         jLabel_CantJugadores.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
@@ -78,6 +97,20 @@ public class Principal extends javax.swing.JFrame {
         jComboBox_NumJugadores.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "3", "4", "5", "6", "7" }));
         getContentPane().add(jComboBox_NumJugadores, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 320, 80, 30));
         getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 40, 160, 170));
+=======
+        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 320, 240, 50));
+        getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 40, 160, 170));
+
+        btnOpciones.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/7333779.png"))); // NOI18N
+        btnOpciones.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnOpcionesActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btnOpciones, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 390, 70, 70));
+
+        wallpaper.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/14749bb109fb4d289fd6969319dbce5b.jpg"))); // NOI18N
+>>>>>>> 6c861fe (Primeras modificaciones)
         getContentPane().add(wallpaper, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 570, 520));
 
         pack();
@@ -87,16 +120,32 @@ public class Principal extends javax.swing.JFrame {
         // TODO add your handling code here:
         //System.out.println(jComboBox_NumJugadores.getSelectedItem());
 
+<<<<<<< HEAD
         String eleccion = jComboBox_NumJugadores.getSelectedItem().toString();
 
         int personajeElegido = determinarPersonaje(0, Principal.personajes.size());
 
         Partida p = new Partida(Integer.parseInt(eleccion), personajeElegido);
         p.setVisible(true);
+=======
+//        String eleccion = jComboBox_NumJugadores.getSelectedItem().toString();
+
+//        int personajeElegido = determinarPersonaje(0, Principal.personajes.size());s
+
+//        Partida p = new Partida(Integer.parseInt(eleccion), personajeElegido);
+//        p.setVisible(true);
+>>>>>>> 6c861fe (Primeras modificaciones)
 
 
     }//GEN-LAST:event_jButton1ActionPerformed
 
+<<<<<<< HEAD
+=======
+    private void btnOpcionesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnOpcionesActionPerformed
+        new Opciones().setVisible(true);
+    }//GEN-LAST:event_btnOpcionesActionPerformed
+
+>>>>>>> 6c861fe (Primeras modificaciones)
     /**
      * @param args the command line arguments
      */
@@ -133,6 +182,7 @@ public class Principal extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+<<<<<<< HEAD
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
     private javax.swing.JComboBox<String> jComboBox_NumJugadores;
@@ -140,6 +190,13 @@ public class Principal extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel_CantJugadores;
     private javax.swing.JLabel jLabel_Titulo1;
     private javax.swing.JLabel jLabel_Titulo2;
+=======
+    private javax.swing.JButton btnOpciones;
+    private javax.swing.JButton jButton1;
+    private javax.swing.JButton jButton2;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel_Titulo1;
+>>>>>>> 6c861fe (Primeras modificaciones)
     private javax.swing.JLabel wallpaper;
     // End of variables declaration//GEN-END:variables
 
